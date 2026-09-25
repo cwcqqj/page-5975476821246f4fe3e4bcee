@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.liuyiguojijiaoyu.cn/sitemap.xml
